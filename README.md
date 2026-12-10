@@ -40,7 +40,7 @@
 
 ### 2. Git 克隆到本地 / Clone via Git
 
-```bash
+
 git clone [https://github.com/niubideren111/Fishing-Game-Source-Code.git](https://github.com/niubideren111/Fishing-Game-Source-Code.git)
 cd Fishing-Game-Source-Code
 
