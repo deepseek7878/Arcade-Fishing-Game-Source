@@ -26,7 +26,10 @@
 <img width="1251" height="699" alt="2222" src="https://github.com/user-attachments/assets/ce2a04ba-2481-42bb-9257-109e08665bac" />
 <img width="1251" height="690" alt="0000000" src="https://github.com/user-attachments/assets/94f5e9a0-cca0-4f7b-938a-94c9f340e3c4" />
 
+##  📱 💰 获取源码 | Contact
+📱 Telegram：@fox_lovemyself
 
+📧 Email：lihongbo9414@gmail.com
 
 ## 下载与快速开始 / Download & Quick Start
 
